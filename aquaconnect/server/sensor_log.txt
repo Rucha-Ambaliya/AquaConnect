@@ -1,0 +1,3033 @@
+{'water_level': 100, 'humidity': 48.5, 'temperature': 31.4}
+{'water_level': 0, 'humidity': 48.5, 'temperature': 31.4}
+{'water_level': 0, 'humidity': 48.5, 'temperature': 31.5}
+{'water_level': 0, 'humidity': 48.3, 'temperature': 31.5}
+{'water_level': 0, 'humidity': 48.1, 'temperature': 31.5}
+{'water_level': 0, 'humidity': 48.0, 'temperature': 31.5}
+{'water_level': 0, 'humidity': 47.9, 'temperature': 31.5}
+{'water_level': 0, 'humidity': 47.7, 'temperature': 31.5}
+{'water_level': 0, 'humidity': 47.6, 'temperature': 31.5}
+{'water_level': 0, 'humidity': 47.6, 'temperature': 31.5}
+{'water_level': 0, 'humidity': 47.5, 'temperature': 31.4}
+{'water_level': 0, 'humidity': 47.3, 'temperature': 31.4}
+{'water_level': 0, 'humidity': 47.2, 'temperature': 31.4}
+{'water_level': 0, 'humidity': 47.1, 'temperature': 31.3}
+{'water_level': 0, 'humidity': 47.0, 'temperature': 31.3}
+{'water_level': 0, 'humidity': 47.0, 'temperature': 31.2}
+{'water_level': 0, 'humidity': 46.9, 'temperature': 31.1}
+{'water_level': 0, 'humidity': 46.9, 'temperature': 31.1}
+{'water_level': 0, 'humidity': 46.9, 'temperature': 31.0}
+{'water_level': 0, 'humidity': 46.9, 'temperature': 31.0}
+{'water_level': 0, 'humidity': 46.9, 'temperature': 31.0}
+{'water_level': 0, 'humidity': 46.9, 'temperature': 31.0}
+{'water_level': 0, 'humidity': 46.9, 'temperature': 31.0}
+{'water_level': 0, 'humidity': 47.1, 'temperature': 31.0}
+{'water_level': 0, 'humidity': 47.1, 'temperature': 31.0}
+{'water_level': 0, 'humidity': 47.4, 'temperature': 31.0}
+{'water_level': 0, 'humidity': 47.4, 'temperature': 31.0}
+{'water_level': 0, 'humidity': 47.4, 'temperature': 31.0}
+{'water_level': 0, 'humidity': 47.5, 'temperature': 31.0}
+{'water_level': 0, 'humidity': 47.9, 'temperature': 31.0}
+{'water_level': 0, 'humidity': 48.2, 'temperature': 31.0}
+{'water_level': 0, 'humidity': 48.3, 'temperature': 31.0}
+{'water_level': 0, 'humidity': 48.4, 'temperature': 31.0}
+{'water_level': 0, 'humidity': 48.2, 'temperature': 31.0}
+{'water_level': 0, 'humidity': 47.9, 'temperature': 31.0}
+{'water_level': 0, 'humidity': 47.8, 'temperature': 30.9}
+{'water_level': 0, 'humidity': 47.7, 'temperature': 30.9}
+{'water_level': 0, 'humidity': 47.7, 'temperature': 30.9}
+{'water_level': 0, 'humidity': 47.9, 'temperature': 30.8}
+{'water_level': 0, 'humidity': 48.0, 'temperature': 30.8}
+{'water_level': 0, 'humidity': 48.2, 'temperature': 30.8}
+{'water_level': 95, 'humidity': 48.3, 'temperature': 30.8}
+{'water_level': 96, 'humidity': 48.3, 'temperature': 30.8}
+{'water_level': 95, 'humidity': 48.4, 'temperature': 30.8}
+{'water_level': 83, 'humidity': 48.4, 'temperature': 30.7}
+{'water_level': 0, 'humidity': 48.4, 'temperature': 30.7}
+{'water_level': 0, 'humidity': 48.3, 'temperature': 30.7}
+{'water_level': 0, 'humidity': 48.2, 'temperature': 30.7}
+{'water_level': 0, 'humidity': 48.1, 'temperature': 30.7}
+{'water_level': 0, 'humidity': 48.3, 'temperature': 30.7}
+{'water_level': 0, 'humidity': 48.6, 'temperature': 30.7}
+{'water_level': 0, 'humidity': 48.6, 'temperature': 30.6}
+{'water_level': 0, 'humidity': 48.6, 'temperature': 30.6}
+{'water_level': 0, 'humidity': 48.5, 'temperature': 30.7}
+{'water_level': 0, 'humidity': 48.5, 'temperature': 30.7}
+{'water_level': 0, 'humidity': 48.7, 'temperature': 30.7}
+{'water_level': 0, 'humidity': 48.6, 'temperature': 30.7}
+{'water_level': 0, 'humidity': 48.5, 'temperature': 30.7}
+{'water_level': 0, 'humidity': 48.5, 'temperature': 30.8}
+{'water_level': 0, 'humidity': 48.3, 'temperature': 30.8}
+{'water_level': 0, 'humidity': 48.1, 'temperature': 30.7}
+{'water_level': 0, 'humidity': 48.1, 'temperature': 30.7}
+{'water_level': 0, 'humidity': 48.5, 'temperature': 30.6}
+{'water_level': 0, 'humidity': 48.3, 'temperature': 30.6}
+{'water_level': 0, 'humidity': 48.3, 'temperature': 30.6}
+{'water_level': 0, 'humidity': 48.4, 'temperature': 30.6}
+{'water_level': 0, 'humidity': 48.4, 'temperature': 30.6}
+{'water_level': 0, 'humidity': 48.4, 'temperature': 30.7}
+{'water_level': 0, 'humidity': 48.3, 'temperature': 30.7}
+{'water_level': 91, 'humidity': 48.1, 'temperature': 30.8}
+{'water_level': 93, 'humidity': 48.1, 'temperature': 30.8}
+{'water_level': 91, 'humidity': 48.0, 'temperature': 30.8}
+{'water_level': 93, 'humidity': 47.9, 'temperature': 30.8}
+{'water_level': 89, 'humidity': 47.8, 'temperature': 30.8}
+{'water_level': 79, 'humidity': 47.7, 'temperature': 30.8}
+{'water_level': 96, 'humidity': 47.6, 'temperature': 30.8}
+{'water_level': 96, 'humidity': 47.5, 'temperature': 30.8}
+{'water_level': 96, 'humidity': 47.4, 'temperature': 30.8}
+{'water_level': 95, 'humidity': 47.5, 'temperature': 30.7}
+{'water_level': 85, 'humidity': 47.5, 'temperature': 30.7}
+{'water_level': 0, 'humidity': 47.5, 'temperature': 30.6}
+{'water_level': 0, 'humidity': 47.5, 'temperature': 30.5}
+{'water_level': 0, 'humidity': 47.6, 'temperature': 30.5}
+{'water_level': 96, 'humidity': 47.6, 'temperature': 30.4}
+{'water_level': 96, 'humidity': 47.7, 'temperature': 30.3}
+{'water_level': 96, 'humidity': 47.7, 'temperature': 30.2}
+{'water_level': 75, 'humidity': 47.8, 'temperature': 30.1}
+{'water_level': 0, 'humidity': 47.8, 'temperature': 30.1}
+{'water_level': 79, 'humidity': 47.8, 'temperature': 30.1}
+{'water_level': 0, 'humidity': 47.9, 'temperature': 30.1}
+{'water_level': 0, 'humidity': 48.0, 'temperature': 30.1}
+{'water_level': 100, 'humidity': 65.1, 'temperature': 25.4}
+{'water_level': 95, 'humidity': 65.1, 'temperature': 25.4}
+{'water_level': 90, 'humidity': 65.0, 'temperature': 25.4}
+{'water_level': 86, 'humidity': 65.0, 'temperature': 25.4}
+{'water_level': 82, 'humidity': 65.0, 'temperature': 25.4}
+{'water_level': 78, 'humidity': 65.0, 'temperature': 25.4}
+{'water_level': 73, 'humidity': 65.0, 'temperature': 25.4}
+{'water_level': 68, 'humidity': 65.0, 'temperature': 25.4}
+{'water_level': 64, 'humidity': 65.0, 'temperature': 25.4}
+{'water_level': 59, 'humidity': 65.0, 'temperature': 25.4}
+{'water_level': 55, 'humidity': 64.9, 'temperature': 25.4}
+{'water_level': 55, 'humidity': 64.9, 'temperature': 25.4}
+{'water_level': 55, 'humidity': 64.9, 'temperature': 25.4}
+{'water_level': 54, 'humidity': 64.9, 'temperature': 25.4}
+{'water_level': 54, 'humidity': 64.9, 'temperature': 25.4}
+{'water_level': 54, 'humidity': 64.9, 'temperature': 25.4}
+{'water_level': 54, 'humidity': 64.9, 'temperature': 25.4}
+{'water_level': 54, 'humidity': 64.9, 'temperature': 25.3}
+{'water_level': 53, 'humidity': 64.9, 'temperature': 25.3}
+{'water_level': 53, 'humidity': 65.0, 'temperature': 25.4}
+{'water_level': 54, 'humidity': 64.9, 'temperature': 25.4}
+{'water_level': 54, 'humidity': 64.9, 'temperature': 25.4}
+{'water_level': 54, 'humidity': 64.9, 'temperature': 25.4}
+{'water_level': 55, 'humidity': 64.9, 'temperature': 25.4}
+{'water_level': 54, 'humidity': 64.9, 'temperature': 25.4}
+{'water_level': 54, 'humidity': 64.9, 'temperature': 25.3}
+{'water_level': 54, 'humidity': 64.9, 'temperature': 25.3}
+{'water_level': 54, 'humidity': 64.9, 'temperature': 25.3}
+{'water_level': 54, 'humidity': 64.9, 'temperature': 25.3}
+{'water_level': 55, 'humidity': 64.9, 'temperature': 25.3}
+{'water_level': 54, 'humidity': 64.9, 'temperature': 25.3}
+{'water_level': 54, 'humidity': 64.9, 'temperature': 25.3}
+{'water_level': 54, 'humidity': 64.9, 'temperature': 25.3}
+{'water_level': 53, 'humidity': 64.9, 'temperature': 25.3}
+{'water_level': 53, 'humidity': 64.9, 'temperature': 25.3}
+{'water_level': 53, 'humidity': 64.9, 'temperature': 25.3}
+{'water_level': 53, 'humidity': 65.0, 'temperature': 25.3}
+{'water_level': 53, 'humidity': 65.0, 'temperature': 25.3}
+{'water_level': 53, 'humidity': 65.1, 'temperature': 25.3}
+{'water_level': 53, 'humidity': 65.0, 'temperature': 25.3}
+{'water_level': 53, 'humidity': 65.1, 'temperature': 25.3}
+{'water_level': 52, 'humidity': 65.0, 'temperature': 25.3}
+{'water_level': 52, 'humidity': 65.0, 'temperature': 25.3}
+{'water_level': 52, 'humidity': 65.0, 'temperature': 25.3}
+{'water_level': 52, 'humidity': 65.0, 'temperature': 25.3}
+{'water_level': 53, 'humidity': 65.1, 'temperature': 25.3}
+{'water_level': 53, 'humidity': 65.1, 'temperature': 25.3}
+{'water_level': 53, 'humidity': 65.1, 'temperature': 25.3}
+{'water_level': 53, 'humidity': 65.1, 'temperature': 25.3}
+{'water_level': 52, 'humidity': 65.1, 'temperature': 25.3}
+{'water_level': 53, 'humidity': 65.1, 'temperature': 25.3}
+{'water_level': 53, 'humidity': 65.1, 'temperature': 25.3}
+{'water_level': 53, 'humidity': 65.0, 'temperature': 25.3}
+{'water_level': 54, 'humidity': 65.0, 'temperature': 25.3}
+{'water_level': 53, 'humidity': 65.0, 'temperature': 25.3}
+{'water_level': 53, 'humidity': 65.0, 'temperature': 25.3}
+{'water_level': 53, 'humidity': 65.0, 'temperature': 25.3}
+{'water_level': 53, 'humidity': 65.0, 'temperature': 25.3}
+{'water_level': 53, 'humidity': 65.0, 'temperature': 25.3}
+{'water_level': 53, 'humidity': 65.0, 'temperature': 25.3}
+{'water_level': 53, 'humidity': 65.0, 'temperature': 25.3}
+{'water_level': 53, 'humidity': 65.0, 'temperature': 25.3}
+{'water_level': 53, 'humidity': 65.0, 'temperature': 25.3}
+{'water_level': 53, 'humidity': 65.0, 'temperature': 25.3}
+{'water_level': 53, 'humidity': 65.0, 'temperature': 25.3}
+{'water_level': 53, 'humidity': 65.0, 'temperature': 25.4}
+{'water_level': 53, 'humidity': 65.0, 'temperature': 25.4}
+{'water_level': 53, 'humidity': 65.0, 'temperature': 25.4}
+{'water_level': 53, 'humidity': 65.0, 'temperature': 25.4}
+{'water_level': 53, 'humidity': 65.0, 'temperature': 25.4}
+{'water_level': 53, 'humidity': 65.0, 'temperature': 25.4}
+{'water_level': 53, 'humidity': 65.0, 'temperature': 25.4}
+{'water_level': 53, 'humidity': 64.9, 'temperature': 25.4}
+{'water_level': 53, 'humidity': 64.9, 'temperature': 25.4}
+{'water_level': 53, 'humidity': 64.9, 'temperature': 25.4}
+{'water_level': 50, 'humidity': 64.9, 'temperature': 25.4}
+{'water_level': 51, 'humidity': 64.9, 'temperature': 25.4}
+{'water_level': 51, 'humidity': 64.9, 'temperature': 25.4}
+{'water_level': 52, 'humidity': 64.9, 'temperature': 25.4}
+{'water_level': 54, 'humidity': 65.1, 'temperature': 25.3}
+{'water_level': 53, 'humidity': 65.1, 'temperature': 25.3}
+{'water_level': 53, 'humidity': 65.1, 'temperature': 25.3}
+{'water_level': 54, 'humidity': 65.2, 'temperature': 25.3}
+{'water_level': 54, 'humidity': 65.2, 'temperature': 25.3}
+{'water_level': 54, 'humidity': 65.2, 'temperature': 25.3}
+{'water_level': 54, 'humidity': 65.2, 'temperature': 25.3}
+{'water_level': 54, 'humidity': 65.2, 'temperature': 25.3}
+{'water_level': 54, 'humidity': 65.2, 'temperature': 25.2}
+{'water_level': 54, 'humidity': 65.2, 'temperature': 25.2}
+{'water_level': 54, 'humidity': 65.2, 'temperature': 25.2}
+{'water_level': 54, 'humidity': 65.2, 'temperature': 25.2}
+{'water_level': 53, 'humidity': 65.2, 'temperature': 25.2}
+{'water_level': 53, 'humidity': 65.2, 'temperature': 25.2}
+{'water_level': 53, 'humidity': 65.2, 'temperature': 25.2}
+{'water_level': 52, 'humidity': 65.4, 'temperature': 25.2}
+{'water_level': 52, 'humidity': 65.4, 'temperature': 25.2}
+{'water_level': 52, 'humidity': 65.4, 'temperature': 25.2}
+{'water_level': 52, 'humidity': 65.4, 'temperature': 25.3}
+{'water_level': 52, 'humidity': 65.4, 'temperature': 25.3}
+{'water_level': 52, 'humidity': 65.4, 'temperature': 25.3}
+{'water_level': 52, 'humidity': 65.4, 'temperature': 25.3}
+{'water_level': 53, 'humidity': 65.3, 'temperature': 25.3}
+{'water_level': 52, 'humidity': 65.3, 'temperature': 25.3}
+{'water_level': 52, 'humidity': 65.2, 'temperature': 25.3}
+{'water_level': 52, 'humidity': 65.2, 'temperature': 25.3}
+{'water_level': 52, 'humidity': 65.2, 'temperature': 25.3}
+{'water_level': 52, 'humidity': 65.2, 'temperature': 25.3}
+{'water_level': 52, 'humidity': 65.2, 'temperature': 25.3}
+{'water_level': 52, 'humidity': 65.1, 'temperature': 25.3}
+{'water_level': 51, 'humidity': 65.1, 'temperature': 25.3}
+{'water_level': 51, 'humidity': 65.1, 'temperature': 25.3}
+{'water_level': 100, 'humidity': 73.8, 'temperature': 24.0}
+{'water_level': 95, 'humidity': 73.8, 'temperature': 24.1}
+{'water_level': 89, 'humidity': 73.7, 'temperature': 24.3}
+{'water_level': 84, 'humidity': 73.6, 'temperature': 24.4}
+{'water_level': 80, 'humidity': 73.4, 'temperature': 24.5}
+{'water_level': 76, 'humidity': 73.2, 'temperature': 24.6}
+{'water_level': 71, 'humidity': 73.0, 'temperature': 24.7}
+{'water_level': 66, 'humidity': 72.8, 'temperature': 24.7}
+{'water_level': 60, 'humidity': 72.6, 'temperature': 24.8}
+{'water_level': 55, 'humidity': 72.4, 'temperature': 24.9}
+{'water_level': 50, 'humidity': 72.0, 'temperature': 24.9}
+{'water_level': 49, 'humidity': 71.8, 'temperature': 25.0}
+{'water_level': 49, 'humidity': 71.6, 'temperature': 25.0}
+{'water_level': 49, 'humidity': 70.9, 'temperature': 25.0}
+{'water_level': 48, 'humidity': 70.7, 'temperature': 25.0}
+{'water_level': 43, 'humidity': 70.5, 'temperature': 25.1}
+{'water_level': 39, 'humidity': 70.2, 'temperature': 25.1}
+{'water_level': 36, 'humidity': 70.0, 'temperature': 25.2}
+{'water_level': 32, 'humidity': 69.8, 'temperature': 25.2}
+{'water_level': 32, 'humidity': 69.6, 'temperature': 25.2}
+{'water_level': 31, 'humidity': 69.5, 'temperature': 25.3}
+{'water_level': 30, 'humidity': 69.4, 'temperature': 25.3}
+{'water_level': 29, 'humidity': 69.2, 'temperature': 25.3}
+{'water_level': 28, 'humidity': 69.1, 'temperature': 25.3}
+{'water_level': 26, 'humidity': 69.0, 'temperature': 25.4}
+{'water_level': 28, 'humidity': 68.9, 'temperature': 25.4}
+{'water_level': 30, 'humidity': 68.8, 'temperature': 25.4}
+{'water_level': 32, 'humidity': 68.7, 'temperature': 25.4}
+{'water_level': 34, 'humidity': 68.6, 'temperature': 25.4}
+{'water_level': 33, 'humidity': 68.5, 'temperature': 25.5}
+{'water_level': 33, 'humidity': 68.4, 'temperature': 25.5}
+{'water_level': 32, 'humidity': 68.3, 'temperature': 25.5}
+{'water_level': 31, 'humidity': 68.2, 'temperature': 25.5}
+{'water_level': 15, 'humidity': 68.2, 'temperature': 25.5}
+{'water_level': 5, 'humidity': 68.1, 'temperature': 25.5}
+{'water_level': 0, 'humidity': 68.0, 'temperature': 25.6}
+{'water_level': 0, 'humidity': 67.9, 'temperature': 25.6}
+{'water_level': 0, 'humidity': 67.9, 'temperature': 25.6}
+{'water_level': 0, 'humidity': 67.8, 'temperature': 25.6}
+{'water_level': 0, 'humidity': 67.8, 'temperature': 25.6}
+{'water_level': 0, 'humidity': 67.8, 'temperature': 25.6}
+{'water_level': 0, 'humidity': 67.7, 'temperature': 25.7}
+{'water_level': 0, 'humidity': 67.6, 'temperature': 25.7}
+{'water_level': 5, 'humidity': 67.5, 'temperature': 25.7}
+{'water_level': 19, 'humidity': 67.4, 'temperature': 25.7}
+{'water_level': 32, 'humidity': 67.3, 'temperature': 25.7}
+{'water_level': 44, 'humidity': 67.3, 'temperature': 25.7}
+{'water_level': 56, 'humidity': 67.2, 'temperature': 25.7}
+{'water_level': 67, 'humidity': 67.2, 'temperature': 25.7}
+{'water_level': 67, 'humidity': 67.1, 'temperature': 25.7}
+{'water_level': 67, 'humidity': 67.1, 'temperature': 25.7}
+{'water_level': 66, 'humidity': 67.1, 'temperature': 25.8}
+{'water_level': 66, 'humidity': 67.0, 'temperature': 25.8}
+{'water_level': 66, 'humidity': 67.0, 'temperature': 25.8}
+{'water_level': 66, 'humidity': 67.0, 'temperature': 25.8}
+{'water_level': 66, 'humidity': 66.9, 'temperature': 25.8}
+{'water_level': 66, 'humidity': 69.9, 'temperature': 26.0}
+{'water_level': 67, 'humidity': 75.4, 'temperature': 26.5}
+{'water_level': 68, 'humidity': 78.2, 'temperature': 27.2}
+{'water_level': 66, 'humidity': 79.3, 'temperature': 27.8}
+{'water_level': 66, 'humidity': 77.6, 'temperature': 28.1}
+{'water_level': 65, 'humidity': 76.2, 'temperature': 28.3}
+{'water_level': 66, 'humidity': 75.2, 'temperature': 28.5}
+{'water_level': 62, 'humidity': 74.1, 'temperature': 28.6}
+{'water_level': 56, 'humidity': 73.8, 'temperature': 28.8}
+{'water_level': 56, 'humidity': 72.0, 'temperature': 28.9}
+{'water_level': 55, 'humidity': 69.5, 'temperature': 29.0}
+{'water_level': 54, 'humidity': 67.7, 'temperature': 29.0}
+{'water_level': 53, 'humidity': 66.3, 'temperature': 28.9}
+{'water_level': 55, 'humidity': 64.7, 'temperature': 28.9}
+{'water_level': 55, 'humidity': 63.2, 'temperature': 28.8}
+{'water_level': 56, 'humidity': 61.8, 'temperature': 28.7}
+{'water_level': 56, 'humidity': 60.7, 'temperature': 28.6}
+{'water_level': 59, 'humidity': 59.9, 'temperature': 28.5}
+{'water_level': 65, 'humidity': 59.5, 'temperature': 28.5}
+{'water_level': 66, 'humidity': 59.2, 'temperature': 28.4}
+{'water_level': 67, 'humidity': 58.9, 'temperature': 28.3}
+{'water_level': 68, 'humidity': 58.7, 'temperature': 28.3}
+{'water_level': 68, 'humidity': 58.5, 'temperature': 28.2}
+{'water_level': 68, 'humidity': 58.3, 'temperature': 28.1}
+{'water_level': 68, 'humidity': 58.2, 'temperature': 28.1}
+{'water_level': 68, 'humidity': 58.1, 'temperature': 28.0}
+{'water_level': 69, 'humidity': 58.3, 'temperature': 28.0}
+{'water_level': 69, 'humidity': 58.3, 'temperature': 27.9}
+{'water_level': 69, 'humidity': 58.3, 'temperature': 27.9}
+{'water_level': 69, 'humidity': 58.3, 'temperature': 27.8}
+{'water_level': 68, 'humidity': 58.3, 'temperature': 27.7}
+{'water_level': 69, 'humidity': 58.3, 'temperature': 27.7}
+{'water_level': 69, 'humidity': 58.3, 'temperature': 27.6}
+{'water_level': 69, 'humidity': 58.4, 'temperature': 27.6}
+{'water_level': 70, 'humidity': 58.5, 'temperature': 27.5}
+{'water_level': 69, 'humidity': 58.6, 'temperature': 27.5}
+{'water_level': 69, 'humidity': 58.7, 'temperature': 27.4}
+{'water_level': 69, 'humidity': 58.7, 'temperature': 27.4}
+{'water_level': 69, 'humidity': 58.8, 'temperature': 27.4}
+{'water_level': 70, 'humidity': 58.9, 'temperature': 27.3}
+{'water_level': 70, 'humidity': 59.0, 'temperature': 27.3}
+{'water_level': 70, 'humidity': 59.1, 'temperature': 27.3}
+{'water_level': 70, 'humidity': 59.2, 'temperature': 27.2}
+{'water_level': 70, 'humidity': 59.2, 'temperature': 27.2}
+{'water_level': 70, 'humidity': 59.3, 'temperature': 27.2}
+{'water_level': 64, 'humidity': 59.4, 'temperature': 27.2}
+{'water_level': 59, 'humidity': 59.6, 'temperature': 27.1}
+{'water_level': 59, 'humidity': 60.6, 'temperature': 27.1}
+{'water_level': 58, 'humidity': 64.1, 'temperature': 27.2}
+{'water_level': 61, 'humidity': 65.2, 'temperature': 27.3}
+{'water_level': 61, 'humidity': 65.5, 'temperature': 27.3}
+{'water_level': 61, 'humidity': 65.6, 'temperature': 27.4}
+{'water_level': 64, 'humidity': 65.0, 'temperature': 27.4}
+{'water_level': 64, 'humidity': 64.3, 'temperature': 27.4}
+{'water_level': 64, 'humidity': 63.5, 'temperature': 27.4}
+{'water_level': 71, 'humidity': 65.4, 'temperature': 27.4}
+{'water_level': 76, 'humidity': 67.0, 'temperature': 27.6}
+{'water_level': 76, 'humidity': 68.9, 'temperature': 27.8}
+{'water_level': 77, 'humidity': 67.6, 'temperature': 28.0}
+{'water_level': 75, 'humidity': 66.3, 'temperature': 28.2}
+{'water_level': 75, 'humidity': 65.8, 'temperature': 28.3}
+{'water_level': 75, 'humidity': 64.8, 'temperature': 28.3}
+{'water_level': 72, 'humidity': 63.8, 'temperature': 28.3}
+{'water_level': 72, 'humidity': 63.0, 'temperature': 28.3}
+{'water_level': 73, 'humidity': 63.9, 'temperature': 28.3}
+{'water_level': 72, 'humidity': 65.2, 'temperature': 28.4}
+{'water_level': 71, 'humidity': 68.8, 'temperature': 28.6}
+{'water_level': 71, 'humidity': 0.0, 'temperature': 0.0}
+{'water_level': 70, 'humidity': 0.0, 'temperature': 0.0}
+{'water_level': 69, 'humidity': 0.0, 'temperature': 0.0}
+{'water_level': 68, 'humidity': 0.0, 'temperature': 0.0}
+{'water_level': 67, 'humidity': 0.0, 'temperature': 0.0}
+{'water_level': 67, 'humidity': 0.0, 'temperature': 0.0}
+{'water_level': 67, 'humidity': 0.0, 'temperature': 0.0}
+{'water_level': 66, 'humidity': 0.0, 'temperature': 0.0}
+{'water_level': 65, 'humidity': 0.0, 'temperature': 0.0}
+{'water_level': 67, 'humidity': 0.0, 'temperature': 0.0}
+{'water_level': 66, 'humidity': 0.0, 'temperature': 0.0}
+{'water_level': 66, 'humidity': 0.0, 'temperature': 0.0}
+{'water_level': 67, 'humidity': 0.0, 'temperature': 0.0}
+{'water_level': 67, 'humidity': 0.0, 'temperature': 0.0}
+{'water_level': 67, 'humidity': 0.0, 'temperature': 0.0}
+{'water_level': 67, 'humidity': 0.0, 'temperature': 0.0}
+{'water_level': 65, 'humidity': 0.0, 'temperature': 0.0}
+{'water_level': 65, 'humidity': 0.0, 'temperature': 0.0}
+{'water_level': 66, 'humidity': 0.0, 'temperature': 0.0}
+{'water_level': 64, 'humidity': 0.0, 'temperature': 0.0}
+{'water_level': 63, 'humidity': 0.0, 'temperature': 0.0}
+{'water_level': 61, 'humidity': 0.0, 'temperature': 0.0}
+{'water_level': 61, 'humidity': 0.0, 'temperature': 0.0}
+{'water_level': 61, 'humidity': 0.0, 'temperature': 0.0}
+{'water_level': 61, 'humidity': 0.0, 'temperature': 0.0}
+{'water_level': 61, 'humidity': 0.0, 'temperature': 0.0}
+{'water_level': 63, 'humidity': 0.0, 'temperature': 0.0}
+{'water_level': 62, 'humidity': 0.0, 'temperature': 0.0}
+{'water_level': 62, 'humidity': 0.0, 'temperature': 0.0}
+{'water_level': 63, 'humidity': 0.0, 'temperature': 0.0}
+{'water_level': 64, 'humidity': 0.0, 'temperature': 0.0}
+{'water_level': 66, 'humidity': 0.0, 'temperature': 0.0}
+{'water_level': 66, 'humidity': 0.0, 'temperature': 0.0}
+{'water_level': 67, 'humidity': 0.0, 'temperature': 0.0}
+{'water_level': 67, 'humidity': 0.0, 'temperature': 0.0}
+{'water_level': 69, 'humidity': 0.0, 'temperature': 0.0}
+{'water_level': 69, 'humidity': 0.0, 'temperature': 0.0}
+{'water_level': 69, 'humidity': 0.0, 'temperature': 0.0}
+{'water_level': 70, 'humidity': 0.0, 'temperature': 0.0}
+{'water_level': 71, 'humidity': 0.0, 'temperature': 0.0}
+{'water_level': 71, 'humidity': 0.0, 'temperature': 0.0}
+{'water_level': 70, 'humidity': 0.0, 'temperature': 0.0}
+{'water_level': 70, 'humidity': 0.0, 'temperature': 0.0}
+{'water_level': 68, 'humidity': 0.0, 'temperature': 0.0}
+{'water_level': 67, 'humidity': 0.0, 'temperature': 0.0}
+{'water_level': 65, 'humidity': 0.0, 'temperature': 0.0}
+{'water_level': 60, 'humidity': 0.0, 'temperature': 0.0}
+{'water_level': 58, 'humidity': 0.0, 'temperature': 0.0}
+{'water_level': 55, 'humidity': 0.0, 'temperature': 0.0}
+{'water_level': 49, 'humidity': 0.0, 'temperature': 0.0}
+{'water_level': 29, 'humidity': 0.0, 'temperature': 0.0}
+{'water_level': 25, 'humidity': 0.0, 'temperature': 0.0}
+{'water_level': 6, 'humidity': 0.0, 'temperature': 0.0}
+{'water_level': 0, 'humidity': 0.0, 'temperature': 0.0}
+{'water_level': 100, 'humidity': 0.0, 'temperature': 0.0}
+{'water_level': 87, 'humidity': 0.0, 'temperature': 0.0}
+{'water_level': 75, 'humidity': 0.0, 'temperature': 0.0}
+{'water_level': 62, 'humidity': 0.0, 'temperature': 0.0}
+{'water_level': 50, 'humidity': 0.0, 'temperature': 0.0}
+{'water_level': 100, 'humidity': 0.0, 'temperature': 0.0}
+{'water_level': 90, 'humidity': 0.0, 'temperature': 0.0}
+{'water_level': 90, 'humidity': 0.0, 'temperature': 0.0}
+{'water_level': 90, 'humidity': 0.0, 'temperature': 0.0}
+{'water_level': 90, 'humidity': 0.0, 'temperature': 0.0}
+{'water_level': 90, 'humidity': 0.0, 'temperature': 0.0}
+{'water_level': 80, 'humidity': 0.0, 'temperature': 0.0}
+{'water_level': 71, 'humidity': 0.0, 'temperature': 0.0}
+{'water_level': 68, 'humidity': 0.0, 'temperature': 0.0}
+{'water_level': 63, 'humidity': 0.0, 'temperature': 0.0}
+{'water_level': 58, 'humidity': 0.0, 'temperature': 0.0}
+{'water_level': 62, 'humidity': 0.0, 'temperature': 0.0}
+{'water_level': 51, 'humidity': 0.0, 'temperature': 0.0}
+{'water_level': 48, 'humidity': 0.0, 'temperature': 0.0}
+{'water_level': 44, 'humidity': 0.0, 'temperature': 0.0}
+{'water_level': 44, 'humidity': 0.0, 'temperature': 0.0}
+{'water_level': 54, 'humidity': 0.0, 'temperature': 0.0}
+{'water_level': 60, 'humidity': 0.0, 'temperature': 0.0}
+{'water_level': 58, 'humidity': 0.0, 'temperature': 0.0}
+{'water_level': 59, 'humidity': 0.0, 'temperature': 0.0}
+{'water_level': 60, 'humidity': 0.0, 'temperature': 0.0}
+{'water_level': 62, 'humidity': 0.0, 'temperature': 0.0}
+{'water_level': 69, 'humidity': 0.0, 'temperature': 0.0}
+{'water_level': 69, 'humidity': 0.0, 'temperature': 0.0}
+{'water_level': 68, 'humidity': 0.0, 'temperature': 0.0}
+{'water_level': 64, 'humidity': 0.0, 'temperature': 0.0}
+{'water_level': 60, 'humidity': 0.0, 'temperature': 0.0}
+{'water_level': 59, 'humidity': 0.0, 'temperature': 0.0}
+{'water_level': 59, 'humidity': 0.0, 'temperature': 0.0}
+{'water_level': 59, 'humidity': 0.0, 'temperature': 0.0}
+{'water_level': 59, 'humidity': 0.0, 'temperature': 0.0}
+{'water_level': 59, 'humidity': 0.0, 'temperature': 0.0}
+{'water_level': 59, 'humidity': 0.0, 'temperature': 0.0}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 25, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 32, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1021}
+{'water_level': 10, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1022}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 87, 'moisture': 1023}
+{'water_level': 88, 'moisture': 1023}
+{'water_level': 86, 'moisture': 1023}
+{'water_level': 88, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 89, 'moisture': 1023}
+{'water_level': 88, 'moisture': 1023}
+{'water_level': 90, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 84, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 84, 'moisture': 1023}
+{'water_level': 84, 'moisture': 1023}
+{'water_level': 83, 'moisture': 1023}
+{'water_level': 83, 'moisture': 1023}
+{'water_level': 78, 'moisture': 1023}
+{'water_level': 78, 'moisture': 1023}
+{'water_level': 78, 'moisture': 1023}
+{'water_level': 78, 'moisture': 1023}
+{'water_level': 78, 'moisture': 1023}
+{'water_level': 78, 'moisture': 1023}
+{'water_level': 78, 'moisture': 1023}
+{'water_level': 76, 'moisture': 1023}
+{'water_level': 93, 'moisture': 1023}
+{'water_level': 92, 'moisture': 1023}
+{'water_level': 92, 'moisture': 1023}
+{'water_level': 93, 'moisture': 1023}
+{'water_level': 92, 'moisture': 1023}
+{'water_level': 93, 'moisture': 1023}
+{'water_level': 92, 'moisture': 1023}
+{'water_level': 92, 'moisture': 1023}
+{'water_level': 93, 'moisture': 1023}
+{'water_level': 92, 'moisture': 1023}
+{'water_level': 92, 'moisture': 1023}
+{'water_level': 92, 'moisture': 1023}
+{'water_level': 92, 'moisture': 1023}
+{'water_level': 92, 'moisture': 1023}
+{'water_level': 92, 'moisture': 1023}
+{'water_level': 92, 'moisture': 1023}
+{'water_level': 92, 'moisture': 1023}
+{'water_level': 92, 'moisture': 1023}
+{'water_level': 92, 'moisture': 1023}
+{'water_level': 92, 'moisture': 1023}
+{'water_level': 92, 'moisture': 1023}
+{'water_level': 92, 'moisture': 1023}
+{'water_level': 92, 'moisture': 1023}
+{'water_level': 92, 'moisture': 1023}
+{'water_level': 92, 'moisture': 1023}
+{'water_level': 92, 'moisture': 1023}
+{'water_level': 92, 'moisture': 1023}
+{'water_level': 91, 'moisture': 1023}
+{'water_level': 92, 'moisture': 1023}
+{'water_level': 92, 'moisture': 1023}
+{'water_level': 92, 'moisture': 1023}
+{'water_level': 92, 'moisture': 1023}
+{'water_level': 91, 'moisture': 1023}
+{'water_level': 92, 'moisture': 1023}
+{'water_level': 92, 'moisture': 1023}
+{'water_level': 92, 'moisture': 1023}
+{'water_level': 92, 'moisture': 1023}
+{'water_level': 92, 'moisture': 1023}
+{'water_level': 92, 'moisture': 1023}
+{'water_level': 91, 'moisture': 1023}
+{'water_level': 91, 'moisture': 1023}
+{'water_level': 91, 'moisture': 1023}
+{'water_level': 91, 'moisture': 1023}
+{'water_level': 91, 'moisture': 1023}
+{'water_level': 90, 'moisture': 1023}
+{'water_level': 90, 'moisture': 1023}
+{'water_level': 90, 'moisture': 1023}
+{'water_level': 90, 'moisture': 1023}
+{'water_level': 90, 'moisture': 1023}
+{'water_level': 90, 'moisture': 1023}
+{'water_level': 90, 'moisture': 1023}
+{'water_level': 90, 'moisture': 1023}
+{'water_level': 90, 'moisture': 1023}
+{'water_level': 90, 'moisture': 1023}
+{'water_level': 90, 'moisture': 1023}
+{'water_level': 90, 'moisture': 1023}
+{'water_level': 88, 'moisture': 1023}
+{'water_level': 95, 'moisture': 1023}
+{'water_level': 96, 'moisture': 1023}
+{'water_level': 88, 'moisture': 1023}
+{'water_level': 89, 'moisture': 1023}
+{'water_level': 96, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 93, 'moisture': 1023}
+{'water_level': 92, 'moisture': 1023}
+{'water_level': 90, 'moisture': 1023}
+{'water_level': 93, 'moisture': 1023}
+{'water_level': 96, 'moisture': 1023}
+{'water_level': 20, 'moisture': 1023}
+{'water_level': 4, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 48, 'moisture': 1023}
+{'water_level': 27, 'moisture': 1023}
+{'water_level': 29, 'moisture': 1023}
+{'water_level': 28, 'moisture': 1023}
+{'water_level': 29, 'moisture': 1023}
+{'water_level': 28, 'moisture': 1023}
+{'water_level': 29, 'moisture': 1023}
+{'water_level': 29, 'moisture': 1023}
+{'water_level': 75, 'moisture': 1023}
+{'water_level': 29, 'moisture': 1023}
+{'water_level': 50, 'moisture': 1023}
+{'water_level': 29, 'moisture': 1023}
+{'water_level': 27, 'moisture': 1023}
+{'water_level': 28, 'moisture': 1023}
+{'water_level': 26, 'moisture': 1023}
+{'water_level': 18, 'moisture': 1023}
+{'water_level': 22, 'moisture': 1023}
+{'water_level': 26, 'moisture': 1023}
+{'water_level': 25, 'moisture': 1023}
+{'water_level': 96, 'moisture': 1023}
+{'water_level': 71, 'moisture': 1023}
+{'water_level': 94, 'moisture': 1023}
+{'water_level': 94, 'moisture': 1023}
+{'water_level': 80, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 77, 'moisture': 1023}
+{'water_level': 76, 'moisture': 1023}
+{'water_level': 94, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 95, 'moisture': 1023}
+{'water_level': 95, 'moisture': 1023}
+{'water_level': 95, 'moisture': 1023}
+{'water_level': 95, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1022}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1022}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1022}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1022}
+{'water_level': 0, 'moisture': 1021}
+{'water_level': 0, 'moisture': 1022}
+{'water_level': 0, 'moisture': 1022}
+{'water_level': 0, 'moisture': 1022}
+{'water_level': 0, 'moisture': 1022}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1022}
+{'water_level': 91, 'moisture': 1021}
+{'water_level': 94, 'moisture': 1021}
+{'water_level': 94, 'moisture': 1022}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1022}
+{'water_level': 0, 'moisture': 1022}
+{'water_level': 0, 'moisture': 1022}
+{'water_level': 0, 'moisture': 1022}
+{'water_level': 0, 'moisture': 1022}
+{'water_level': 0, 'moisture': 1022}
+{'water_level': 0, 'moisture': 1022}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1022}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1022}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1022}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1021}
+{'water_level': 0, 'moisture': 1022}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1023}
+{'water_level': 0, 'moisture': 1021}
+{'water_level': 0, 'moisture': 1022}
+{'water_level': 0, 'moisture': 1022}
+{'water_level': 0, 'moisture': 1022}
+{'water_level': 0, 'moisture': 1022}
+{'water_level': 0, 'moisture': 1022}
+{'water_level': 0, 'moisture': 1022}
+{'water_level': 0, 'moisture': 1022}
+{'water_level': 0, 'moisture': 1021}
+{'water_level': 0, 'moisture': 1022}
+{'water_level': 0, 'moisture': 1022}
+{'water_level': 0, 'moisture': 1022}
+{'water_level': 95, 'moisture': 1021}
+{'water_level': 94, 'moisture': 1023}
+{'water_level': 95, 'moisture': 1019}
+{'water_level': 95, 'moisture': 1017}
+{'water_level': 95, 'moisture': 1017}
+{'water_level': 95, 'moisture': 1017}
+{'water_level': 95, 'moisture': 1000}
+{'water_level': 95, 'moisture': 1001}
+{'water_level': 94, 'moisture': 1000}
+{'water_level': 0, 'moisture': 1004}
+{'water_level': 93, 'moisture': 1007}
+{'water_level': 0, 'moisture': 1007}
+{'water_level': 0, 'moisture': 1007}
+{'water_level': 0, 'moisture': 1006}
+{'water_level': 0, 'moisture': 1007}
+{'water_level': 0, 'moisture': 1006}
+{'water_level': 0, 'moisture': 1007}
+{'water_level': 0, 'moisture': 1007}
+{'water_level': 0, 'moisture': 1007}
+{'water_level': 0, 'moisture': 1005}
+{'water_level': 0, 'moisture': 1007}
+{'water_level': 0, 'moisture': 1006}
+{'water_level': 0, 'moisture': 1006}
+{'water_level': 0, 'moisture': 1006}
+{'water_level': 0, 'moisture': 1005}
+{'water_level': 0, 'moisture': 1007}
+{'water_level': 0, 'moisture': 1006}
+{'water_level': 0, 'moisture': 1007}
+{'water_level': 0, 'moisture': 1006}
+{'water_level': 0, 'moisture': 1006}
+{'water_level': 0, 'moisture': 1008}
+{'water_level': 0, 'moisture': 1008}
+{'water_level': 0, 'moisture': 1007}
+{'water_level': 0, 'moisture': 1007}
+{'water_level': 0, 'moisture': 1006}
+{'water_level': 0, 'moisture': 1006}
+{'water_level': 0, 'moisture': 1006}
+{'water_level': 0, 'moisture': 1006}
+{'water_level': 0, 'moisture': 1006}
+{'water_level': 0, 'moisture': 1006}
+{'water_level': 95, 'moisture': 1006}
+{'water_level': 0, 'moisture': 1006}
+{'water_level': 95, 'moisture': 1022}
+{'water_level': 95, 'moisture': 981}
+{'water_level': 95, 'moisture': 983}
+{'water_level': 95, 'moisture': 1022}
+{'water_level': 95, 'moisture': 1023}
+{'water_level': 95, 'moisture': 1022}
+{'water_level': 95, 'moisture': 1022}
+{'water_level': 95, 'moisture': 1020}
+{'water_level': 95, 'moisture': 1016}
+{'water_level': 95, 'moisture': 1022}
+{'water_level': 95, 'moisture': 1015}
+{'water_level': 95, 'moisture': 1023}
+{'water_level': 95, 'moisture': 1015}
+{'water_level': 94, 'moisture': 1017}
+{'water_level': 94, 'moisture': 1019}
+{'water_level': 95, 'moisture': 1017}
+{'water_level': 95, 'moisture': 1018}
+{'water_level': 94, 'moisture': 1018}
+{'water_level': 94, 'moisture': 1018}
+{'water_level': 95, 'moisture': 1018}
+{'water_level': 95, 'moisture': 1018}
+{'water_level': 0, 'moisture': 1018}
+{'water_level': 95, 'moisture': 1020}
+{'water_level': 95, 'moisture': 1019}
+{'water_level': 95, 'moisture': 637}
+{'water_level': 95, 'moisture': 642}
+{'water_level': 95, 'moisture': 640}
+{'water_level': 95, 'moisture': 637}
+{'water_level': 95, 'moisture': 636}
+{'water_level': 95, 'moisture': 636}
+{'water_level': 95, 'moisture': 635}
+{'water_level': 95, 'moisture': 631}
+{'water_level': 95, 'moisture': 630}
+{'water_level': 95, 'moisture': 631}
+{'water_level': 95, 'moisture': 1017}
+{'water_level': 95, 'moisture': 1016}
+{'water_level': 95, 'moisture': 1017}
+{'water_level': 95, 'moisture': 1018}
+{'water_level': 95, 'moisture': 1015}
+{'water_level': 95, 'moisture': 1017}
+{'water_level': 95, 'moisture': 1019}
+{'water_level': 95, 'moisture': 1021}
+{'water_level': 95, 'moisture': 1019}
+{'water_level': 95, 'moisture': 1016}
+{'water_level': 95, 'moisture': 1020}
+{'water_level': 95, 'moisture': 1022}
+{'water_level': 95, 'moisture': 1020}
+{'water_level': 95, 'moisture': 1019}
+{'water_level': 95, 'moisture': 1019}
+{'water_level': 95, 'moisture': 1018}
+{'water_level': 95, 'moisture': 1019}
+{'water_level': 95, 'moisture': 1020}
+{'water_level': 95, 'moisture': 1020}
+{'water_level': 95, 'moisture': 1018}
+{'water_level': 95, 'moisture': 1019}
+{'water_level': 95, 'moisture': 1020}
+{'water_level': 95, 'moisture': 1020}
+{'water_level': 95, 'moisture': 1022}
+{'water_level': 95, 'moisture': 1020}
+{'water_level': 95, 'moisture': 1020}
+{'water_level': 95, 'moisture': 1019}
+{'water_level': 95, 'moisture': 1019}
+{'water_level': 95, 'moisture': 1019}
+{'water_level': 95, 'moisture': 1018}
+{'water_level': 95, 'moisture': 1021}
+{'water_level': 95, 'moisture': 1022}
+{'water_level': 94, 'moisture': 1021}
+{'water_level': 0, 'moisture': 1022}
+{'water_level': 95, 'moisture': 1022}
+{'water_level': 94, 'moisture': 1023}
+{'water_level': 94, 'moisture': 1022}
+{'water_level': 94, 'moisture': 1022}
+{'water_level': 94, 'moisture': 1021}
+{'water_level': 94, 'moisture': 1023}
+{'water_level': 94, 'moisture': 1022}
+{'water_level': 94, 'moisture': 1022}
+{'water_level': 95, 'moisture': 1023}
+{'water_level': 94, 'moisture': 1022}
+{'water_level': 95, 'moisture': 1022}
+{'water_level': 95, 'moisture': 1022}
+{'water_level': 95, 'moisture': 1022}
+{'water_level': 95, 'moisture': 1021}
+{'water_level': 95, 'moisture': 1021}
+{'water_level': 95, 'moisture': 1021}
+{'water_level': 95, 'moisture': 1022}
+{'water_level': 95, 'moisture': 1023}
+{'water_level': 94, 'moisture': 1023}
+{'water_level': 95, 'moisture': 1022}
+{'water_level': 94, 'moisture': 1023}
+{'water_level': 94, 'moisture': 1021}
+{'water_level': 94, 'moisture': 1022}
+{'water_level': 94, 'moisture': 1022}
+{'water_level': 94, 'moisture': 1023}
+{'water_level': 94, 'moisture': 1021}
+{'water_level': 94, 'moisture': 1021}
+{'water_level': 94, 'moisture': 1022}
+{'water_level': 94, 'moisture': 1023}
+{'water_level': 94, 'moisture': 1022}
+{'water_level': 94, 'moisture': 1023}
+{'water_level': 94, 'moisture': 1022}
+{'water_level': 94, 'moisture': 1023}
+{'water_level': 94, 'moisture': 1022}
+{'water_level': 94, 'moisture': 1023}
+{'water_level': 94, 'moisture': 1023}
+{'water_level': 94, 'moisture': 1021}
+{'water_level': 94, 'moisture': 1022}
+{'water_level': 94, 'moisture': 1023}
+{'water_level': 94, 'moisture': 1022}
+{'water_level': 94, 'moisture': 1022}
+{'water_level': 94, 'moisture': 1022}
+{'water_level': 94, 'moisture': 1023}
+{'water_level': 94, 'moisture': 1023}
+{'water_level': 94, 'moisture': 1021}
+{'water_level': 94, 'moisture': 1022}
+{'water_level': 94, 'moisture': 1022}
+{'water_level': 94, 'moisture': 1022}
+{'water_level': 94, 'moisture': 1022}
+{'water_level': 94, 'moisture': 1023}
+{'water_level': 94, 'moisture': 1023}
+{'water_level': 94, 'moisture': 1021}
+{'water_level': 94, 'moisture': 1022}
+{'water_level': 94, 'moisture': 1022}
+{'water_level': 94, 'moisture': 1022}
+{'water_level': 94, 'moisture': 1022}
+{'water_level': 94, 'moisture': 1022}
+{'water_level': 94, 'moisture': 1021}
+{'water_level': 94, 'moisture': 1022}
+{'water_level': 94, 'moisture': 1022}
+{'water_level': 94, 'moisture': 1022}
+{'water_level': 94, 'moisture': 1022}
+{'water_level': 94, 'moisture': 1021}
+{'water_level': 94, 'moisture': 1023}
+{'water_level': 94, 'moisture': 1023}
+{'water_level': 94, 'moisture': 1021}
+{'water_level': 94, 'moisture': 1021}
+{'water_level': 94, 'moisture': 1022}
+{'water_level': 94, 'moisture': 1022}
+{'water_level': 94, 'moisture': 1022}
+{'water_level': 95, 'moisture': 1021}
+{'water_level': 95, 'moisture': 1023}
+{'water_level': 95, 'moisture': 1022}
+{'water_level': 95, 'moisture': 1021}
+{'water_level': 95, 'moisture': 1022}
+{'water_level': 95, 'moisture': 1022}
+{'water_level': 95, 'moisture': 1021}
+{'water_level': 95, 'moisture': 1022}
+{'water_level': 95, 'moisture': 1021}
+{'water_level': 95, 'moisture': 1022}
+{'water_level': 95, 'moisture': 1022}
+{'water_level': 95, 'moisture': 1021}
+{'water_level': 95, 'moisture': 1022}
+{'water_level': 95, 'moisture': 1022}
+{'water_level': 95, 'moisture': 1022}
+{'water_level': 95, 'moisture': 1022}
+{'water_level': 95, 'moisture': 1021}
+{'water_level': 95, 'moisture': 1022}
+{'water_level': 95, 'moisture': 1021}
+{'water_level': 95, 'moisture': 1021}
+{'water_level': 95, 'moisture': 1022}
+{'water_level': 95, 'moisture': 1023}
+{'water_level': 95, 'moisture': 1023}
+{'water_level': 95, 'moisture': 1022}
+{'water_level': 95, 'moisture': 1021}
+{'water_level': 95, 'moisture': 1022}
+{'water_level': 95, 'moisture': 1022}
+{'water_level': 95, 'moisture': 1023}
+{'water_level': 95, 'moisture': 1022}
+{'water_level': 95, 'moisture': 1022}
+{'water_level': 95, 'moisture': 1023}
+{'water_level': 95, 'moisture': 1021}
+{'water_level': 94, 'moisture': 1023}
+{'water_level': 94, 'moisture': 1023}
+{'water_level': 94, 'moisture': 1022}
+{'water_level': 94, 'moisture': 1023}
+{'water_level': 94, 'moisture': 1023}
+{'water_level': 94, 'moisture': 1023}
+{'water_level': 94, 'moisture': 1023}
+{'water_level': 94, 'moisture': 1023}
+{'water_level': 94, 'moisture': 1023}
+{'water_level': 95, 'moisture': 1023}
+{'water_level': 94, 'moisture': 1023}
+{'water_level': 94, 'moisture': 1023}
+{'water_level': 95, 'moisture': 1023}
+{'water_level': 94, 'moisture': 1023}
+{'water_level': 94, 'moisture': 1023}
+{'water_level': 95, 'moisture': 1023}
+{'water_level': 94, 'moisture': 1023}
+{'water_level': 94, 'moisture': 1023}
+{'water_level': 94, 'moisture': 1023}
+{'water_level': 94, 'moisture': 1023}
+{'water_level': 94, 'moisture': 1023}
+{'water_level': 94, 'moisture': 1023}
+{'water_level': 95, 'moisture': 1023}
+{'water_level': 94, 'moisture': 1023}
+{'water_level': 94, 'moisture': 1023}
+{'water_level': 95, 'moisture': 1023}
+{'water_level': 94, 'moisture': 1023}
+{'water_level': 94, 'moisture': 1023}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 64}
+{'water_level': 0, 'moisture': 63}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 94, 'moisture': 100}
+{'water_level': 94, 'moisture': 100}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 22}
+{'water_level': 95, 'moisture': 25}
+{'water_level': 95, 'moisture': 23}
+{'water_level': 95, 'moisture': 60}
+{'water_level': 95, 'moisture': 60}
+{'water_level': 95, 'moisture': 60}
+{'water_level': 95, 'moisture': 60}
+{'water_level': 96, 'moisture': 60}
+{'water_level': 96, 'moisture': 60}
+{'water_level': 96, 'moisture': 60}
+{'water_level': 96, 'moisture': 60}
+{'water_level': 96, 'moisture': 61}
+{'water_level': 96, 'moisture': 61}
+{'water_level': 96, 'moisture': 0}
+{'water_level': 96, 'moisture': 0}
+{'water_level': 96, 'moisture': 0}
+{'water_level': 96, 'moisture': 0}
+{'water_level': 96, 'moisture': 0}
+{'water_level': 96, 'moisture': 0}
+{'water_level': 96, 'moisture': 0}
+{'water_level': 96, 'moisture': 0}
+{'water_level': 96, 'moisture': 0}
+{'water_level': 96, 'moisture': 0}
+{'water_level': 96, 'moisture': 0}
+{'water_level': 96, 'moisture': 0}
+{'water_level': 96, 'moisture': 0}
+{'water_level': 96, 'moisture': 0}
+{'water_level': 96, 'moisture': 0}
+{'water_level': 96, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 36, 'moisture': 0}
+{'water_level': 40, 'moisture': 0}
+{'water_level': 17, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 6, 'moisture': 0}
+{'water_level': 6, 'moisture': 0}
+{'water_level': 6, 'moisture': 0}
+{'water_level': 6, 'moisture': 0}
+{'water_level': 6, 'moisture': 0}
+{'water_level': 6, 'moisture': 0}
+{'water_level': 100, 'moisture': 0}
+{'water_level': 100, 'moisture': 0}
+{'water_level': 100, 'moisture': 0}
+{'water_level': 100, 'moisture': 0}
+{'water_level': 100, 'moisture': 0}
+{'water_level': 100, 'moisture': 0}
+{'water_level': 100, 'moisture': 0}
+{'water_level': 100, 'moisture': 0}
+{'water_level': 100, 'moisture': 0}
+{'water_level': 100, 'moisture': 0}
+{'water_level': 100, 'moisture': 0}
+{'water_level': 100, 'moisture': 0}
+{'water_level': 100, 'moisture': 0}
+{'water_level': 100, 'moisture': 0}
+{'water_level': 100, 'moisture': 0}
+{'water_level': 100, 'moisture': 0}
+{'water_level': 100, 'moisture': 0}
+{'water_level': 100, 'moisture': 0}
+{'water_level': 100, 'moisture': 0}
+{'water_level': 100, 'moisture': 0}
+{'water_level': 100, 'moisture': 0}
+{'water_level': 100, 'moisture': 0}
+{'water_level': 100, 'moisture': 0}
+{'water_level': 100, 'moisture': 0}
+{'water_level': 100, 'moisture': 0}
+{'water_level': 100, 'moisture': 0}
+{'water_level': 100, 'moisture': 0}
+{'water_level': 100, 'moisture': 0}
+{'water_level': 100, 'moisture': 0}
+{'water_level': 6, 'moisture': 0}
+{'water_level': 6, 'moisture': 0}
+{'water_level': 6, 'moisture': 0}
+{'water_level': 6, 'moisture': 0}
+{'water_level': 6, 'moisture': 0}
+{'water_level': 6, 'moisture': 0}
+{'water_level': 6, 'moisture': 0}
+{'water_level': 6, 'moisture': 0}
+{'water_level': 6, 'moisture': 0}
+{'water_level': 6, 'moisture': 0}
+{'water_level': 6, 'moisture': 0}
+{'water_level': 6, 'moisture': 0}
+{'water_level': 6, 'moisture': 0}
+{'water_level': 6, 'moisture': 0}
+{'water_level': 6, 'moisture': 0}
+{'water_level': 6, 'moisture': 0}
+{'water_level': 6, 'moisture': 0}
+{'water_level': 6, 'moisture': 0}
+{'water_level': 6, 'moisture': 0}
+{'water_level': 6, 'moisture': 0}
+{'water_level': 6, 'moisture': 0}
+{'water_level': 6, 'moisture': 0}
+{'water_level': 6, 'moisture': 30}
+{'water_level': 6, 'moisture': 30}
+{'water_level': 6, 'moisture': 27}
+{'water_level': 6, 'moisture': 0}
+{'water_level': 6, 'moisture': 0}
+{'water_level': 6, 'moisture': 0}
+{'water_level': 6, 'moisture': 0}
+{'water_level': 6, 'moisture': 0}
+{'water_level': 6, 'moisture': 0}
+{'water_level': 6, 'moisture': 0}
+{'water_level': 6, 'moisture': 0}
+{'water_level': 6, 'moisture': 0}
+{'water_level': 6, 'moisture': 0}
+{'water_level': 6, 'moisture': 0}
+{'water_level': 6, 'moisture': 0}
+{'water_level': 6, 'moisture': 0}
+{'water_level': 6, 'moisture': 0}
+{'water_level': 6, 'moisture': 0}
+{'water_level': 6, 'moisture': 0}
+{'water_level': 6, 'moisture': 0}
+{'water_level': 6, 'moisture': 0}
+{'water_level': 6, 'moisture': 0}
+{'water_level': 6, 'moisture': 0}
+{'water_level': 6, 'moisture': 0}
+{'water_level': 6, 'moisture': 0}
+{'water_level': 6, 'moisture': 0}
+{'water_level': 6, 'moisture': 0}
+{'water_level': 6, 'moisture': 0}
+{'water_level': 6, 'moisture': 0}
+{'water_level': 6, 'moisture': 0}
+{'water_level': 6, 'moisture': 0}
+{'water_level': 6, 'moisture': 0}
+{'water_level': 6, 'moisture': 0}
+{'water_level': 6, 'moisture': 0}
+{'water_level': 100, 'moisture': 0}
+{'water_level': 5, 'moisture': 0}
+{'water_level': 4, 'moisture': 0}
+{'water_level': 4, 'moisture': 0}
+{'water_level': 4, 'moisture': 0}
+{'water_level': 4, 'moisture': 0}
+{'water_level': 4, 'moisture': 0}
+{'water_level': 4, 'moisture': 0}
+{'water_level': 4, 'moisture': 0}
+{'water_level': 4, 'moisture': 0}
+{'water_level': 4, 'moisture': 0}
+{'water_level': 4, 'moisture': 0}
+{'water_level': 4, 'moisture': 0}
+{'water_level': 4, 'moisture': 0}
+{'water_level': 4, 'moisture': 0}
+{'water_level': 4, 'moisture': 0}
+{'water_level': 4, 'moisture': 0}
+{'water_level': 4, 'moisture': 0}
+{'water_level': 4, 'moisture': 0}
+{'water_level': 4, 'moisture': 0}
+{'water_level': 4, 'moisture': 0}
+{'water_level': 4, 'moisture': 0}
+{'water_level': 4, 'moisture': 0}
+{'water_level': 4, 'moisture': 0}
+{'water_level': 4, 'moisture': 0}
+{'water_level': 4, 'moisture': 0}
+{'water_level': 4, 'moisture': 0}
+{'water_level': 4, 'moisture': 0}
+{'water_level': 4, 'moisture': 0}
+{'water_level': 4, 'moisture': 0}
+{'water_level': 4, 'moisture': 0}
+{'water_level': 4, 'moisture': 0}
+{'water_level': 4, 'moisture': 0}
+{'water_level': 4, 'moisture': 0}
+{'water_level': 4, 'moisture': 0}
+{'water_level': 4, 'moisture': 0}
+{'water_level': 4, 'moisture': 0}
+{'water_level': 4, 'moisture': 0}
+{'water_level': 4, 'moisture': 0}
+{'water_level': 5, 'moisture': 0}
+{'water_level': 4, 'moisture': 0}
+{'water_level': 4, 'moisture': 0}
+{'water_level': 4, 'moisture': 0}
+{'water_level': 5, 'moisture': 0}
+{'water_level': 6, 'moisture': 0}
+{'water_level': 100, 'moisture': 0}
+{'water_level': 100, 'moisture': 0}
+{'water_level': 100, 'moisture': 0}
+{'water_level': 100, 'moisture': 0}
+{'water_level': 100, 'moisture': 0}
+{'water_level': 100, 'moisture': 0}
+{'water_level': 100, 'moisture': 0}
+{'water_level': 100, 'moisture': 0}
+{'water_level': 100, 'moisture': 0}
+{'water_level': 100, 'moisture': 0}
+{'water_level': 100, 'moisture': 0}
+{'water_level': 100, 'moisture': 0}
+{'water_level': 100, 'moisture': 0}
+{'water_level': 100, 'moisture': 0}
+{'water_level': 100, 'moisture': 0}
+{'water_level': 100, 'moisture': 0}
+{'water_level': 100, 'moisture': 0}
+{'water_level': 100, 'moisture': 0}
+{'water_level': 100, 'moisture': 0}
+{'water_level': 100, 'moisture': 0}
+{'water_level': 100, 'moisture': 0}
+{'water_level': 100, 'moisture': 0}
+{'water_level': 100, 'moisture': 0}
+{'water_level': 100, 'moisture': 0}
+{'water_level': 100, 'moisture': 0}
+{'water_level': 100, 'moisture': 0}
+{'water_level': 100, 'moisture': 0}
+{'water_level': 100, 'moisture': 0}
+{'water_level': 100, 'moisture': 0}
+{'water_level': 100, 'moisture': 0}
+{'water_level': 100, 'moisture': 0}
+{'water_level': 100, 'moisture': 0}
+{'water_level': 100, 'moisture': 0}
+{'water_level': 100, 'moisture': 0}
+{'water_level': 100, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 96, 'moisture': 0}
+{'water_level': 97, 'moisture': 0}
+{'water_level': 96, 'moisture': 0}
+{'water_level': 96, 'moisture': 0}
+{'water_level': 96, 'moisture': 0}
+{'water_level': 93, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 92, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 97, 'moisture': 0}
+{'water_level': 96, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 96, 'moisture': 0}
+{'water_level': 96, 'moisture': 0}
+{'water_level': 96, 'moisture': 0}
+{'water_level': 96, 'moisture': 0}
+{'water_level': 92, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 92, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 100}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 94, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 93, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 97, 'moisture': 0}
+{'water_level': 96, 'moisture': 0}
+{'water_level': 96, 'moisture': 0}
+{'water_level': 96, 'moisture': 0}
+{'water_level': 96, 'moisture': 0}
+{'water_level': 96, 'moisture': 0}
+{'water_level': 96, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 100, 'moisture': 0}
+{'water_level': 100, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 100, 'moisture': 0}
+{'water_level': 100, 'moisture': 0}
+{'water_level': 100, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 100, 'moisture': 0}
+{'water_level': 100, 'moisture': 0}
+{'water_level': 100, 'moisture': 0}
+{'water_level': 100, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 100, 'moisture': 0}
+{'water_level': 100, 'moisture': 0}
+{'water_level': 100, 'moisture': 0}
+{'water_level': 100, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 8}
+{'water_level': 0, 'moisture': 9}
+{'water_level': 0, 'moisture': 13}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 11}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 17}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 34}
+{'water_level': 0, 'moisture': 37}
+{'water_level': 0, 'moisture': 41}
+{'water_level': 0, 'moisture': 41}
+{'water_level': 0, 'moisture': 41}
+{'water_level': 0, 'moisture': 41}
+{'water_level': 0, 'moisture': 42}
+{'water_level': 0, 'moisture': 42}
+{'water_level': 0, 'moisture': 42}
+{'water_level': 0, 'moisture': 42}
+{'water_level': 0, 'moisture': 43}
+{'water_level': 0, 'moisture': 43}
+{'water_level': 0, 'moisture': 43}
+{'water_level': 0, 'moisture': 43}
+{'water_level': 0, 'moisture': 43}
+{'water_level': 0, 'moisture': 43}
+{'water_level': 0, 'moisture': 44}
+{'water_level': 0, 'moisture': 44}
+{'water_level': 0, 'moisture': 44}
+{'water_level': 0, 'moisture': 45}
+{'water_level': 0, 'moisture': 45}
+{'water_level': 0, 'moisture': 45}
+{'water_level': 0, 'moisture': 45}
+{'water_level': 0, 'moisture': 45}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 100, 'moisture': 0}
+{'water_level': 100, 'moisture': 0}
+{'water_level': 100, 'moisture': 0}
+{'water_level': 100, 'moisture': 0}
+{'water_level': 100, 'moisture': 0}
+{'water_level': 100, 'moisture': 0}
+{'water_level': 100, 'moisture': 0}
+{'water_level': 100, 'moisture': 0}
+{'water_level': 100, 'moisture': 0}
+{'water_level': 100, 'moisture': 0}
+{'water_level': 100, 'moisture': 0}
+{'water_level': 100, 'moisture': 0}
+{'water_level': 100, 'moisture': 0}
+{'water_level': 100, 'moisture': 0}
+{'water_level': 100, 'moisture': 0}
+{'water_level': 100, 'moisture': 0}
+{'water_level': 100, 'moisture': 0}
+{'water_level': 100, 'moisture': 0}
+{'water_level': 100, 'moisture': 0}
+{'water_level': 100, 'moisture': 0}
+{'water_level': 100, 'moisture': 0}
+{'water_level': 100, 'moisture': 0}
+{'water_level': 100, 'moisture': 0}
+{'water_level': 100, 'moisture': 0}
+{'water_level': 100, 'moisture': 0}
+{'water_level': 100, 'moisture': 0}
+{'water_level': 100, 'moisture': 0}
+{'water_level': 100, 'moisture': 0}
+{'water_level': 100, 'moisture': 0}
+{'water_level': 100, 'moisture': 0}
+{'water_level': 100, 'moisture': 0}
+{'water_level': 100, 'moisture': 0}
+{'water_level': 100, 'moisture': 0}
+{'water_level': 100, 'moisture': 0}
+{'water_level': 100, 'moisture': 0}
+{'water_level': 100, 'moisture': 0}
+{'water_level': 100, 'moisture': 0}
+{'water_level': 100, 'moisture': 0}
+{'water_level': 100, 'moisture': 0}
+{'water_level': 100, 'moisture': 0}
+{'water_level': 100, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 24}
+{'water_level': 95, 'moisture': 23}
+{'water_level': 0, 'moisture': 63}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 0}
+{'water_level': 95, 'moisture': 4}
+{'water_level': 95, 'moisture': 4}
+{'water_level': 100, 'moisture': 4}
+{'water_level': 100, 'moisture': 3}
+{'water_level': 100, 'moisture': 3}
+{'water_level': 100, 'moisture': 3}
+{'water_level': 100, 'moisture': 3}
+{'water_level': 100, 'moisture': 3}
+{'water_level': 100, 'moisture': 3}
+{'water_level': 100, 'moisture': 3}
+{'water_level': 100, 'moisture': 3}
+{'water_level': 100, 'moisture': 3}
+{'water_level': 100, 'moisture': 3}
+{'water_level': 100, 'moisture': 3}
+{'water_level': 100, 'moisture': 3}
+{'water_level': 100, 'moisture': 3}
+{'water_level': 100, 'moisture': 3}
+{'water_level': 100, 'moisture': 3}
+{'water_level': 100, 'moisture': 3}
+{'water_level': 100, 'moisture': 3}
+{'water_level': 100, 'moisture': 3}
+{'water_level': 100, 'moisture': 3}
+{'water_level': 100, 'moisture': 3}
+{'water_level': 100, 'moisture': 3}
+{'water_level': 100, 'moisture': 3}
+{'water_level': 100, 'moisture': 3}
+{'water_level': 100, 'moisture': 2}
+{'water_level': 100, 'moisture': 3}
+{'water_level': 0, 'moisture': 997}
+{'water_level': 0, 'moisture': 999}
+{'water_level': 0, 'moisture': 1011}
+{'water_level': 0, 'moisture': 1011}
+{'water_level': 0, 'moisture': 1011}
+{'water_level': 0, 'moisture': 1012}
+{'water_level': 0, 'moisture': 1011}
+{'water_level': 0, 'moisture': 1012}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 90}
+{'water_level': 0, 'moisture': 89}
+{'water_level': 70, 'moisture': 100}
+{'water_level': 70, 'moisture': 100}
+{'water_level': 70, 'moisture': 100}
+{'water_level': 80, 'moisture': 100}
+{'water_level': 40, 'moisture': 100}
+{'water_level': 60, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 87}
+{'water_level': 0, 'moisture': 91}
+{'water_level': 0, 'moisture': 88}
+{'water_level': 0, 'moisture': 83}
+{'water_level': 0, 'moisture': 81}
+{'water_level': 0, 'moisture': 79}
+{'water_level': 0, 'moisture': 79}
+{'water_level': 0, 'moisture': 78}
+{'water_level': 0, 'moisture': 79}
+{'water_level': 0, 'moisture': 79}
+{'water_level': 0, 'moisture': 79}
+{'water_level': 0, 'moisture': 79}
+{'water_level': 0, 'moisture': 79}
+{'water_level': 0, 'moisture': 79}
+{'water_level': 0, 'moisture': 79}
+{'water_level': 0, 'moisture': 79}
+{'water_level': 0, 'moisture': 79}
+{'water_level': 0, 'moisture': 79}
+{'water_level': 0, 'moisture': 79}
+{'water_level': 0, 'moisture': 80}
+{'water_level': 0, 'moisture': 79}
+{'water_level': 0, 'moisture': 79}
+{'water_level': 0, 'moisture': 79}
+{'water_level': 0, 'moisture': 80}
+{'water_level': 0, 'moisture': 80}
+{'water_level': 0, 'moisture': 80}
+{'water_level': 0, 'moisture': 80}
+{'water_level': 0, 'moisture': 80}
+{'water_level': 0, 'moisture': 80}
+{'water_level': 0, 'moisture': 80}
+{'water_level': 0, 'moisture': 79}
+{'water_level': 0, 'moisture': 80}
+{'water_level': 0, 'moisture': 80}
+{'water_level': 0, 'moisture': 80}
+{'water_level': 0, 'moisture': 80}
+{'water_level': 0, 'moisture': 80}
+{'water_level': 0, 'moisture': 80}
+{'water_level': 0, 'moisture': 80}
+{'water_level': 0, 'moisture': 80}
+{'water_level': 0, 'moisture': 80}
+{'water_level': 0, 'moisture': 79}
+{'water_level': 0, 'moisture': 80}
+{'water_level': 0, 'moisture': 80}
+{'water_level': 0, 'moisture': 80}
+{'water_level': 0, 'moisture': 80}
+{'water_level': 50, 'moisture': 80}
+{'water_level': 60, 'moisture': 80}
+{'water_level': 20, 'moisture': 100}
+{'water_level': 20, 'moisture': 0}
+{'water_level': 50, 'moisture': 0}
+{'water_level': 20, 'moisture': 0}
+{'water_level': 20, 'moisture': 0}
+{'water_level': 10, 'moisture': 0}
+{'water_level': 10, 'moisture': 0}
+{'water_level': 10, 'moisture': 0}
+{'water_level': 10, 'moisture': 0}
+{'water_level': 10, 'moisture': 0}
+{'water_level': 60, 'moisture': 0}
+{'water_level': 70, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 40, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 60, 'moisture': 0}
+{'water_level': 60, 'moisture': 0}
+{'water_level': 60, 'moisture': 0}
+{'water_level': 60, 'moisture': 0}
+{'water_level': 60, 'moisture': 0}
+{'water_level': 50, 'moisture': 0}
+{'water_level': 50, 'moisture': 0}
+{'water_level': 50, 'moisture': 0}
+{'water_level': 50, 'moisture': 0}
+{'water_level': 50, 'moisture': 0}
+{'water_level': 50, 'moisture': 0}
+{'water_level': 50, 'moisture': 0}
+{'water_level': 50, 'moisture': 0}
+{'water_level': 60, 'moisture': 5}
+{'water_level': 60, 'moisture': 5}
+{'water_level': 60, 'moisture': 5}
+{'water_level': 60, 'moisture': 5}
+{'water_level': 60, 'moisture': 5}
+{'water_level': 60, 'moisture': 5}
+{'water_level': 60, 'moisture': 45}
+{'water_level': 60, 'moisture': 49}
+{'water_level': 60, 'moisture': 48}
+{'water_level': 60, 'moisture': 49}
+{'water_level': 60, 'moisture': 50}
+{'water_level': 60, 'moisture': 53}
+{'water_level': 60, 'moisture': 54}
+{'water_level': 60, 'moisture': 6}
+{'water_level': 60, 'moisture': 6}
+{'water_level': 60, 'moisture': 6}
+{'water_level': 60, 'moisture': 6}
+{'water_level': 60, 'moisture': 6}
+{'water_level': 60, 'moisture': 6}
+{'water_level': 60, 'moisture': 6}
+{'water_level': 60, 'moisture': 6}
+{'water_level': 60, 'moisture': 6}
+{'water_level': 60, 'moisture': 6}
+{'water_level': 60, 'moisture': 6}
+{'water_level': 60, 'moisture': 6}
+{'water_level': 60, 'moisture': 6}
+{'water_level': 60, 'moisture': 6}
+{'water_level': 60, 'moisture': 6}
+{'water_level': 60, 'moisture': 6}
+{'water_level': 60, 'moisture': 7}
+{'water_level': 60, 'moisture': 12}
+{'water_level': 60, 'moisture': 11}
+{'water_level': 60, 'moisture': 12}
+{'water_level': 60, 'moisture': 12}
+{'water_level': 60, 'moisture': 12}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 60, 'moisture': 2}
+{'water_level': 60, 'moisture': 3}
+{'water_level': 60, 'moisture': 3}
+{'water_level': 60, 'moisture': 2}
+{'water_level': 60, 'moisture': 3}
+{'water_level': 60, 'moisture': 2}
+{'water_level': 60, 'moisture': 2}
+{'water_level': 60, 'moisture': 3}
+{'water_level': 60, 'moisture': 3}
+{'water_level': 60, 'moisture': 3}
+{'water_level': 60, 'moisture': 3}
+{'water_level': 60, 'moisture': 3}
+{'water_level': 60, 'moisture': 3}
+{'water_level': 60, 'moisture': 3}
+{'water_level': 60, 'moisture': 3}
+{'water_level': 60, 'moisture': 3}
+{'water_level': 60, 'moisture': 3}
+{'water_level': 60, 'moisture': 3}
+{'water_level': 60, 'moisture': 3}
+{'water_level': 60, 'moisture': 3}
+{'water_level': 60, 'moisture': 3}
+{'water_level': 60, 'moisture': 3}
+{'water_level': 60, 'moisture': 3}
+{'water_level': 60, 'moisture': 2}
+{'water_level': 60, 'moisture': 2}
+{'water_level': 60, 'moisture': 3}
+{'water_level': 60, 'moisture': 3}
+{'water_level': 60, 'moisture': 2}
+{'water_level': 60, 'moisture': 3}
+{'water_level': 60, 'moisture': 3}
+{'water_level': 60, 'moisture': 3}
+{'water_level': 60, 'moisture': 2}
+{'water_level': 60, 'moisture': 3}
+{'water_level': 60, 'moisture': 3}
+{'water_level': 60, 'moisture': 3}
+{'water_level': 60, 'moisture': 3}
+{'water_level': 60, 'moisture': 3}
+{'water_level': 60, 'moisture': 3}
+{'water_level': 60, 'moisture': 3}
+{'water_level': 60, 'moisture': 3}
+{'water_level': 60, 'moisture': 3}
+{'water_level': 60, 'moisture': 3}
+{'water_level': 60, 'moisture': 3}
+{'water_level': 60, 'moisture': 3}
+{'water_level': 60, 'moisture': 3}
+{'water_level': 60, 'moisture': 3}
+{'water_level': 60, 'moisture': 3}
+{'water_level': 60, 'moisture': 3}
+{'water_level': 60, 'moisture': 3}
+{'water_level': 0, 'moisture': 3}
+{'water_level': 60, 'moisture': 3}
+{'water_level': 60, 'moisture': 3}
+{'water_level': 60, 'moisture': 2}
+{'water_level': 60, 'moisture': 3}
+{'water_level': 60, 'moisture': 3}
+{'water_level': 60, 'moisture': 3}
+{'water_level': 60, 'moisture': 2}
+{'water_level': 60, 'moisture': 3}
+{'water_level': 60, 'moisture': 3}
+{'water_level': 60, 'moisture': 3}
+{'water_level': 60, 'moisture': 3}
+{'water_level': 60, 'moisture': 3}
+{'water_level': 60, 'moisture': 3}
+{'water_level': 60, 'moisture': 3}
+{'water_level': 60, 'moisture': 4}
+{'water_level': 60, 'moisture': 2}
+{'water_level': 60, 'moisture': 3}
+{'water_level': 60, 'moisture': 2}
+{'water_level': 60, 'moisture': 2}
+{'water_level': 60, 'moisture': 2}
+{'water_level': 60, 'moisture': 3}
+{'water_level': 60, 'moisture': 3}
+{'water_level': 0, 'moisture': 2}
+{'water_level': 0, 'moisture': 3}
+{'water_level': 0, 'moisture': 3}
+{'water_level': 0, 'moisture': 2}
+{'water_level': 0, 'moisture': 3}
+{'water_level': 0, 'moisture': 3}
+{'water_level': 0, 'moisture': 3}
+{'water_level': 0, 'moisture': 3}
+{'water_level': 0, 'moisture': 3}
+{'water_level': 0, 'moisture': 3}
+{'water_level': 0, 'moisture': 3}
+{'water_level': 0, 'moisture': 2}
+{'water_level': 0, 'moisture': 2}
+{'water_level': 0, 'moisture': 3}
+{'water_level': 0, 'moisture': 3}
+{'water_level': 0, 'moisture': 3}
+{'water_level': 0, 'moisture': 3}
+{'water_level': 0, 'moisture': 3}
+{'water_level': 0, 'moisture': 3}
+{'water_level': 0, 'moisture': 80}
+{'water_level': 0, 'moisture': 77}
+{'water_level': 0, 'moisture': 76}
+{'water_level': 0, 'moisture': 3}
+{'water_level': 0, 'moisture': 2}
+{'water_level': 0, 'moisture': 4}
+{'water_level': 0, 'moisture': 4}
+{'water_level': 0, 'moisture': 4}
+{'water_level': 0, 'moisture': 4}
+{'water_level': 0, 'moisture': 4}
+{'water_level': 0, 'moisture': 4}
+{'water_level': 67, 'moisture': 4}
+{'water_level': 0, 'moisture': 4}
+{'water_level': 0, 'moisture': 4}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 100, 'moisture': 1}
+{'water_level': 100, 'moisture': 1}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 100, 'moisture': 1}
+{'water_level': 100, 'moisture': 1}
+{'water_level': 100, 'moisture': 1}
+{'water_level': 100, 'moisture': 1}
+{'water_level': 100, 'moisture': 1}
+{'water_level': 100, 'moisture': 1}
+{'water_level': 100, 'moisture': 1}
+{'water_level': 100, 'moisture': 1}
+{'water_level': 100, 'moisture': 1}
+{'water_level': 100, 'moisture': 1}
+{'water_level': 100, 'moisture': 1}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 2}
+{'water_level': 100, 'moisture': 1}
+{'water_level': 100, 'moisture': 1}
+{'water_level': 100, 'moisture': 1}
+{'water_level': 100, 'moisture': 1}
+{'water_level': 100, 'moisture': 1}
+{'water_level': 100, 'moisture': 1}
+{'water_level': 100, 'moisture': 0}
+{'water_level': 100, 'moisture': 0}
+{'water_level': 100, 'moisture': 1}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 100, 'moisture': 1}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 100, 'moisture': 1}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 100, 'moisture': 1}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 100, 'moisture': 1}
+{'water_level': 100, 'moisture': 1}
+{'water_level': 100, 'moisture': 1}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 100, 'moisture': 1}
+{'water_level': 100, 'moisture': 2}
+{'water_level': 100, 'moisture': 2}
+{'water_level': 100, 'moisture': 1}
+{'water_level': 100, 'moisture': 2}
+{'water_level': 100, 'moisture': 2}
+{'water_level': 100, 'moisture': 1}
+{'water_level': 100, 'moisture': 2}
+{'water_level': 100, 'moisture': 1}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 100, 'moisture': 1}
+{'water_level': 100, 'moisture': 2}
+{'water_level': 100, 'moisture': 1}
+{'water_level': 100, 'moisture': 1}
+{'water_level': 100, 'moisture': 1}
+{'water_level': 100, 'moisture': 1}
+{'water_level': 100, 'moisture': 1}
+{'water_level': 100, 'moisture': 2}
+{'water_level': 100, 'moisture': 1}
+{'water_level': 100, 'moisture': 1}
+{'water_level': 100, 'moisture': 1}
+{'water_level': 100, 'moisture': 1}
+{'water_level': 100, 'moisture': 1}
+{'water_level': 100, 'moisture': 1}
+{'water_level': 100, 'moisture': 1}
+{'water_level': 100, 'moisture': 1}
+{'water_level': 100, 'moisture': 1}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 100, 'moisture': 1}
+{'water_level': 100, 'moisture': 1}
+{'water_level': 100, 'moisture': 1}
+{'water_level': 100, 'moisture': 1}
+{'water_level': 100, 'moisture': 2}
+{'water_level': 100, 'moisture': 1}
+{'water_level': 100, 'moisture': 1}
+{'water_level': 0, 'moisture': 2}
+{'water_level': 100, 'moisture': 2}
+{'water_level': 100, 'moisture': 1}
+{'water_level': 100, 'moisture': 1}
+{'water_level': 100, 'moisture': 1}
+{'water_level': 100, 'moisture': 1}
+{'water_level': 100, 'moisture': 1}
+{'water_level': 100, 'moisture': 1}
+{'water_level': 100, 'moisture': 1}
+{'water_level': 100, 'moisture': 1}
+{'water_level': 100, 'moisture': 2}
+{'water_level': 100, 'moisture': 2}
+{'water_level': 100, 'moisture': 2}
+{'water_level': 100, 'moisture': 1}
+{'water_level': 100, 'moisture': 1}
+{'water_level': 100, 'moisture': 2}
+{'water_level': 100, 'moisture': 1}
+{'water_level': 100, 'moisture': 1}
+{'water_level': 100, 'moisture': 2}
+{'water_level': 100, 'moisture': 2}
+{'water_level': 100, 'moisture': 2}
+{'water_level': 100, 'moisture': 1}
+{'water_level': 0, 'moisture': 2}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 2}
+{'water_level': 0, 'moisture': 2}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 2}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 2}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 100, 'moisture': 1}
+{'water_level': 0, 'moisture': 2}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 2}
+{'water_level': 0, 'moisture': 2}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 2}
+{'water_level': 0, 'moisture': 2}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 2}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 2}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 2}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 2}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 2}
+{'water_level': 0, 'moisture': 2}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 15}
+{'water_level': 0, 'moisture': 15}
+{'water_level': 0, 'moisture': 15}
+{'water_level': 0, 'moisture': 15}
+{'water_level': 0, 'moisture': 15}
+{'water_level': 10, 'moisture': 5}
+{'water_level': 33, 'moisture': 4}
+{'water_level': 35, 'moisture': 4}
+{'water_level': 22, 'moisture': 4}
+{'water_level': 0, 'moisture': 4}
+{'water_level': 0, 'moisture': 4}
+{'water_level': 34, 'moisture': 4}
+{'water_level': 0, 'moisture': 4}
+{'water_level': 43, 'moisture': 4}
+{'water_level': 0, 'moisture': 7}
+{'water_level': 0, 'moisture': 5}
+{'water_level': 0, 'moisture': 5}
+{'water_level': 0, 'moisture': 5}
+{'water_level': 0, 'moisture': 5}
+{'water_level': 0, 'moisture': 4}
+{'water_level': 30, 'moisture': 5}
+{'water_level': 21, 'moisture': 4}
+{'water_level': 23, 'moisture': 5}
+{'water_level': 10, 'moisture': 5}
+{'water_level': 0, 'moisture': 5}
+{'water_level': 30, 'moisture': 5}
+{'water_level': 15, 'moisture': 5}
+{'water_level': 25, 'moisture': 5}
+{'water_level': 25, 'moisture': 4}
+{'water_level': 37, 'moisture': 5}
+{'water_level': 16, 'moisture': 4}
+{'water_level': 16, 'moisture': 3}
+{'water_level': 18, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 99}
+{'water_level': 0, 'moisture': 93}
+{'water_level': 12, 'moisture': 89}
+{'water_level': 0, 'moisture': 87}
+{'water_level': 0, 'moisture': 87}
+{'water_level': 0, 'moisture': 85}
+{'water_level': 28, 'moisture': 85}
+{'water_level': 0, 'moisture': 84}
+{'water_level': 7, 'moisture': 84}
+{'water_level': 7, 'moisture': 84}
+{'water_level': 0, 'moisture': 84}
+{'water_level': 13, 'moisture': 84}
+{'water_level': 22, 'moisture': 84}
+{'water_level': 0, 'moisture': 85}
+{'water_level': 0, 'moisture': 85}
+{'water_level': 24, 'moisture': 84}
+{'water_level': 20, 'moisture': 84}
+{'water_level': 16, 'moisture': 84}
+{'water_level': 30, 'moisture': 84}
+{'water_level': 16, 'moisture': 84}
+{'water_level': 33, 'moisture': 84}
+{'water_level': 0, 'moisture': 84}
+{'water_level': 0, 'moisture': 84}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 28}
+{'water_level': 0, 'moisture': 49}
+{'water_level': 0, 'moisture': 43}
+{'water_level': 1, 'moisture': 40}
+{'water_level': 0, 'moisture': 39}
+{'water_level': 0, 'moisture': 38}
+{'water_level': 0, 'moisture': 38}
+{'water_level': 16, 'moisture': 38}
+{'water_level': 18, 'moisture': 38}
+{'water_level': 20, 'moisture': 39}
+{'water_level': 18, 'moisture': 38}
+{'water_level': 33, 'moisture': 40}
+{'water_level': 27, 'moisture': 40}
+{'water_level': 14, 'moisture': 40}
+{'water_level': 14, 'moisture': 40}
+{'water_level': 25, 'moisture': 41}
+{'water_level': 36, 'moisture': 41}
+{'water_level': 36, 'moisture': 41}
+{'water_level': 25, 'moisture': 40}
+{'water_level': 15, 'moisture': 43}
+{'water_level': 0, 'moisture': 42}
+{'water_level': 0, 'moisture': 43}
+{'water_level': 0, 'moisture': 44}
+{'water_level': 0, 'moisture': 47}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 2}
+{'water_level': 0, 'moisture': 4}
+{'water_level': 0, 'moisture': 4}
+{'water_level': 0, 'moisture': 2}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 0, 'moisture': 0}
+{'water_level': 12, 'moisture': 0}
+{'water_level': 25, 'moisture': 0}
+{'water_level': 5, 'moisture': 100}
+{'water_level': 25, 'moisture': 100}
+{'water_level': 25, 'moisture': 100}
+{'water_level': 25, 'moisture': 100}
+{'water_level': 24, 'moisture': 100}
+{'water_level': 0, 'moisture': 100}
+{'water_level': 15, 'moisture': 100}
+{'water_level': 4, 'moisture': 100}
+{'water_level': 0, 'moisture': 100}
+{'water_level': 25, 'moisture': 100}
+{'water_level': 7, 'moisture': 100}
+{'water_level': 15, 'moisture': 100}
+{'water_level': 15, 'moisture': 100}
+{'water_level': 0, 'moisture': 100}
+{'water_level': 16, 'moisture': 100}
+{'water_level': 17, 'moisture': 100}
+{'water_level': 0, 'moisture': 100}
+{'water_level': 0, 'moisture': 100}
+{'water_level': 0, 'moisture': 100}
+{'water_level': 0, 'moisture': 100}
+{'water_level': 0, 'moisture': 100}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 1}
+{'water_level': 0, 'moisture': 100}
+{'water_level': 0, 'moisture': 100}
+{'water_level': 33, 'moisture': 100}
+{'water_level': 13, 'moisture': 100}
+{'water_level': 13, 'moisture': 100}
+{'water_level': 15, 'moisture': 100}
+{'water_level': 0, 'moisture': 100}
+{'water_level': 24, 'moisture': 100}
+{'water_level': 24, 'moisture': 100}
+{'water_level': 13, 'moisture': 100}
+{'water_level': 15, 'moisture': 100}
+{'water_level': 13, 'moisture': 100}
+{'water_level': 24, 'moisture': 100}
+{'water_level': 24, 'moisture': 100}
+{'water_level': 13, 'moisture': 100}
+{'water_level': 15, 'moisture': 100}
+{'water_level': 24, 'moisture': 100}
+{'water_level': 2, 'moisture': 100}
+{'water_level': 0, 'moisture': 100}
+{'water_level': 13, 'moisture': 100}
+{'water_level': 15, 'moisture': 100}
+{'water_level': 13, 'moisture': 100}
+{'water_level': 13, 'moisture': 100}
+{'water_level': 13, 'moisture': 100}
+{'water_level': 13, 'moisture': 100}
+{'water_level': 5, 'moisture': 100}
+{'water_level': 13, 'moisture': 100}
+{'water_level': 13, 'moisture': 100}
+{'water_level': 13, 'moisture': 100}
+{'water_level': 4, 'moisture': 100}
+{'water_level': 15, 'moisture': 100}
+{'water_level': 0, 'moisture': 100}
+{'water_level': 0, 'moisture': 100}
+{'water_level': 13, 'moisture': 100}
+{'water_level': 26, 'moisture': 100}
+{'water_level': 13, 'moisture': 100}
+{'water_level': 13, 'moisture': 100}
+{'water_level': 13, 'moisture': 100}
+{'water_level': 13, 'moisture': 100}
+{'water_level': 15, 'moisture': 100}
+{'water_level': 2, 'moisture': 100}
+{'water_level': 13, 'moisture': 100}
+{'water_level': 13, 'moisture': 100}
+{'water_level': 13, 'moisture': 100}
+{'water_level': 26, 'moisture': 100}
+{'water_level': 24, 'moisture': 100}
+{'water_level': 24, 'moisture': 100}
+{'water_level': 24, 'moisture': 100}
+{'water_level': 24, 'moisture': 100}
+{'water_level': 26, 'moisture': 100}
+{'water_level': 24, 'moisture': 1}
+{'water_level': 24, 'moisture': 1}
+{'water_level': 24, 'moisture': 1}
+{'water_level': 24, 'moisture': 0}
+{'water_level': 26, 'moisture': 0}
+{'water_level': 24, 'moisture': 0}
+{'water_level': 13, 'moisture': 0}
+{'water_level': 24, 'moisture': 0}
+{'water_level': 25, 'moisture': 0}
